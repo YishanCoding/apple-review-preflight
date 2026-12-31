@@ -1,3 +1,5 @@
+<img src=".github/icon.png" alt="项目图标" width="96">
+
 # Apple Review Preflight
 
 > A comprehensive AI skill for Apple App Store review compliance — covering pre-submission checklists, rejection prevention, appeals, and policy tracking.
